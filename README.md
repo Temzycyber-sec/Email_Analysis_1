@@ -73,4 +73,6 @@ Recommended actions ;
 ✅ Implement DMARC p=reject for strict security and avoid accidental compromise 
 ✅ Add the reply-to domain to Email gateway Blocklist
 
+VIDEO EVIDENCE AND ORIGINAL EMAIL COPY AVAILABLE HERE;
+https://drive.google.com/drive/folders/1fYNTL1ZeB-2Kos85tSgCC0O3VnHJrP26?usp=drive_link
 
